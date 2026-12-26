@@ -1,4 +1,5 @@
-# Git Practice
+## My Progress
+I have successfully connected Git with GitHub.# Git Practice
 
 This is my first Git practice repository.
 
