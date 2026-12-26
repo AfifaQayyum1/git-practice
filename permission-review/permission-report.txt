@@ -1,0 +1,16 @@
+Task 2 – Permission Review
+
+Initial permissions:
+All files had permission 644 (rw-r--r--).
+
+Changes made:
+
+1. client-records.txt – 600 (rw-------)
+2. financial-data.txt – 600 (rw-------)
+3. employee-notes.txt – 600 (rw-------)
+4. available-homes.txt – 644 (rw-r--r--)
+5. property-brochure.txt – 644 (rw-r--r--)
+
+Conclusion:
+Sensitive files are restricted to the owner.
+Public property information remains readable.
